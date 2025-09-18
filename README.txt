@@ -1,4 +1,11 @@
 # Student Auth & Attendance App
+Group name: The programmers
+Group members
+1. Samuel Nkansah Aidoo
+2. Kassim Umar
+3. Abdul Basit
+4. Abdul Wakil
+5. Mohammed
 
 This is a simple Flask app for:
 - Registering students and lecturers
